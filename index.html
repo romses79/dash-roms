@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROMS-DASH - Admin Dashboard</title>
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="dark-mode">
+    <div id="roms-scroll-progress"></div>
+    <div id="roms-top-block-container">
+      <div class="roms-mini-topbar">
+        <div class="mini-left-socials">
+          <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <div class="mini-right-date">
+          <i class="fa-regular fa-calendar-days"></i> Rabu, 20 Mei 26
+        </div>
+      </div>
+
+      <header id="roms-main-header" class="capsule-curved">
+        <div class="header-left-side">
+          <div class="dashboard-logo-brand">
+            <img src="img/dash.png" style="max-height: 40px" />
+
+            <div class="brand-text-titles">
+              <h1 style="margin-top: 6px; margin-bottom: 0; line-height: 1">
+                ROMS-DASH
+              </h1>
+
+              <p style="margin: 3px 0 0 0; line-height: 1">Dashboard Admin</p>
+            </div>
+          </div>
+
+          <button id="sidebar-hamburger-trigger" class="header-action-btn">
+            <i class="fa-solid fa-bars fs-5"></i>
+          </button>
+
+          <div class="header-search-box">
+            <input type="text" placeholder="Search..." />
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+
+        <div class="header-right-side">
+          <div class="notification-bell-container">
+            <i class="fa-regular fa-bell fs-5"></i>
+            <span class="active-green-dot"></span>
+          </div>
+          <div class="user-profile-avatar-circle">
+            <i class="fa-solid fa-user text-secondary"></i>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <div id="roms-page-layout">
+      <aside id="roms-sidebar-panel">
+        <nav class="inner-sidebar-nav">
+          <ul>
+            <li class="">
+              <a href="#">
+                <i class="fa-solid fa-gauge"></i>
+                <span class="nav-text">Dashboard</span>
+                <span class="nav-chevron"></span>
+              </a>
+            </li>
+            <li class="nav-group-title">Components</li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-layer-group"></i>
+                <span class="nav-text">UI elements</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <span class="nav-text">Widgets</span>
+                <span class="badge-blue-new">New</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <span class="nav-text">Forms</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-table"></i>
+                <span class="nav-text">Tables</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span class="nav-text">Charts</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li class="nav-group-title">Apps</li>
+            <li>
+              <a href="#">
+                <i class="fa-regular fa-calendar"></i>
+                <span class="nav-text">Calendar</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-regular fa-address-book"></i>
+                <span class="nav-text">Contacts</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-regular fa-user"></i>
+                <span class="nav-text">Profile</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-regular fa-folder-open"></i>
+                <span class="nav-text">File Manager</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-headset"></i>
+                <span class="nav-text">Help Desk</span>
+                <span class="nav-chevron">▼</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main id="roms-workspace-area">
+        <div class="roms-grey-blocks-row">
+          <div class="block-item block-users">
+            <i class="fa-solid fa-users block-bg-icon"></i>
+            <small class="text-uppercase weight-bold block-subtitle">
+              NEW USERS
+            </small>
+            <h2 class="block-value">125</h2>
+          </div>
+
+          <div class="block-item block-orders">
+            <i class="fa-solid fa-cart-shopping block-bg-icon"></i>
+            <small class="text-uppercase weight-bold block-subtitle">
+              NEW ORDERS
+            </small>
+            <h2 class="block-value">45</h2>
+          </div>
+
+          <div class="block-item block-reviews">
+            <i class="fa-solid fa-star block-bg-icon"></i>
+            <small class="text-uppercase weight-bold block-subtitle">
+              PRODUCT REVIEWS
+            </small>
+            <h2 class="block-value">89</h2>
+          </div>
+
+          <div class="block-item block-visits">
+            <i class="fa-solid fa-eye block-bg-icon"></i>
+            <small class="text-uppercase weight-bold block-subtitle">
+              TODAY VISITS
+            </small>
+            <h2 class="block-value">1,234</h2>
+          </div>
+        </div>
+
+        <div class="roms-workspace-row-1">
+          <div class="content-data-card setup-earning">
+            <div class="split-card-top">
+              <div class="text-info">
+                <h6>EARNING</h6>
+                <h3>$2,562</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+              <div class="radial-ring-container sizing-small">
+                <div class="radial-ring-border">
+                  <span class="ring-percentage">86</span>
+                </div>
+              </div>
+            </div>
+            <div class="split-card-footer">
+              <div>
+                <small>Cost</small>
+                <h4>108</h4>
+                <span class="accent-teal">37.7% Last week</span>
+              </div>
+              <div>
+                <small>Revenue</small>
+                <h4>1168</h4>
+                <span class="accent-red">-18.9% Last week</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-data-card setup-percent">
+            <div class="center-large-ring-box">
+              <div class="large-radial-ring">
+                <div class="inner-ring-labels">
+                  <small>Percent</small>
+                  <h4>70%</h4>
+                </div>
+              </div>
+            </div>
+            <div class="three-columns-footer">
+              <div>
+                <small>Cost</small>
+                <h4>$1,823</h4>
+                <span class="accent-teal">+12%</span>
+              </div>
+              <div>
+                <small>Revenue</small>
+                <h4>$6,830</h4>
+                <span class="accent-teal">+8%</span>
+              </div>
+              <div>
+                <small>Earning</small>
+                <h4>$4,830</h4>
+                <span class="accent-teal">+8%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-data-card setup-total">
+            <div class="total-row-header">
+              <div>
+                <h6>Total</h6>
+                <h3>108</h3>
+              </div>
+              <span class="accent-teal weight-bold">+37.7%</span>
+            </div>
+            <div class="horizontal-bars-stack">
+              <div class="bar-track">
+                <div class="bar-fill-progress" style="width: 80%"></div>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill-progress" style="width: 55%"></div>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill-progress" style="width: 40%"></div>
+              </div>
+            </div>
+            <div class="split-card-footer">
+              <div>
+                <h4>108 <span class="accent-teal">+37.7%</span></h4>
+                <small>Cost</small>
+              </div>
+              <div>
+                <h4>1168 <span class="accent-red">-18.9%</span></h4>
+                <small>Revenue</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="roms-workspace-row-2">
+          <div class="content-data-card">
+            <div class="card-title-flex">
+              <h3>Recent Activity</h3>
+              <a href="#" class="view-all-trigger">View all</a>
+            </div>
+            <div class="activity-timeline-wrapper">
+              <div class="timeline-row">
+                <div class="timeline-indicator blue-node"></div>
+                <div class="timeline-body">
+                  <strong>@Brown Asher</strong>
+                  <span class="text-dim"
+                    >Just created new layout Index, form, table</span
+                  >
+                  <a href="#" class="accent-teal">Tiny Admin</a>
+                  <p class="timeline-meta-tag">
+                    Creative Design <span class="stamp-time">3h ago</span>
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-row">
+                <div class="timeline-indicator teal-node"></div>
+                <div class="timeline-body">
+                  <strong>@Hester Nissim</strong>
+                  <span class="text-dim">has upload new files to</span>
+                  <a href="#" class="accent-teal">Tiny Admin</a>
+                  <div class="timeline-attachments">
+                    <div class="attach-box"></div>
+                    <div class="attach-box"></div>
+                    <div class="attach-box"></div>
+                  </div>
+                  <p class="timeline-meta-tag">
+                    Front-End Development
+                    <span class="stamp-time">10h ago</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-data-card">
+            <div class="card-title-flex">
+              <h3>Recent Data</h3>
+              <a href="#" class="view-all-trigger">View all</a>
+            </div>
+            <div class="responsive-table-scroll">
+              <table class="workspace-native-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Address</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>2474</td>
+                    <td>
+                      <span class="table-user-dot"></span> Brown, Asher D.
+                    </td>
+                    <td>Ap #331-7123 Lobortis Avenue</td>
+                    <td>13/09/2020</td>
+                    <td>
+                      <button class="table-row-opt">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>2786</td>
+                    <td>
+                      <span class="table-user-dot"></span> Leblanc, Yoshio V.
+                    </td>
+                    <td>287-8300 Nisl St.</td>
+                    <td>04/05/2019</td>
+                    <td>
+                      <button class="table-row-opt">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>2747</td>
+                    <td>
+                      <span class="table-user-dot"></span> Hester, Nissim L.
+                    </td>
+                    <td>4577 Cras St.</td>
+                    <td>04/06/2019</td>
+                    <td>
+                      <button class="table-row-opt">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="roms-bottom-full-block">
+          <div class="grey-block-footer-helper"></div>
+        </div>
+      </main>
+    </div>
+
+    <div id="roms-floating-actions-bar">
+      <button
+        id="theme-switcher-toggle"
+        class="floating-btn"
+        title="Ubah Tema Warna"
+      >
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button
+        id="scroll-to-top-trigger"
+        class="floating-btn"
+        title="Kembali ke Atas"
+      >
+        <i class="fa-solid fa-chevron-up"></i>
+      </button>
+    </div>
+
+    <nav id="roms-mobile-bottom-nav">
+      <a href="#" class="nav-item active-nav">
+        <i class="fa-solid fa-house fs-5 mb-1"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-circle-info fs-5 mb-1"></i>
+        <span>Info</span>
+      </a>
+
+      <button id="mobile-main-menu-btn" class="nav-item center-action">
+        <div class="center-circle">
+          <i class="fa-solid fa-plus fs-4"></i>
+        </div>
+      </button>
+
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-book fs-5 mb-1"></i>
+        <span>Panduan</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-arrow-right-to-bracket fs-5 mb-1"></i>
+        <span>Login</span>
+      </a>
+    </nav>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
